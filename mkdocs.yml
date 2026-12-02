@@ -3,4 +3,4 @@ site_url: https://gustavo-belchior.github.io/Manual_holonomico/
 theme:
   name: material
   palette:
-    scheme: indigo
+    scheme: slate
