@@ -45,6 +45,9 @@ nav:
   - Introdução:
       - sobre_nos.md
 
+  - Cálculos:
+      - calculos.md
+
 markdown_extensions:
   - admonition
   - attr_list
