@@ -22,5 +22,6 @@ markdown_extensions:
 
 nav:
   - Home: index.md
-  - Sobre Nos: sobre_nos.md
+  - Manual:
+    - Sobre Nos: sobre_nos.md
   
