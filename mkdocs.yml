@@ -5,12 +5,16 @@ theme:
   name: material
   language: en
   features:
-    - navigation.tabs
-    - navigation.sections
-    - navigation.expand
-    - navigation.top
+    - navigation.footer
     - navigation.indexes
-    - toc.follow
+    # - navigation.instant
+    # - navigation.instant.prefetch
+    # - navigation.instant.progress
+    # - navigation.prune
+    - navigation.sections
+    - navigation.tabs
+    # - navigation.tabs.sticky
+    - navigation.top
   palette:
     scheme: slate
 
