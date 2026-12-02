@@ -13,6 +13,13 @@ theme:
   palette:
     scheme: slate
 
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+
 nav:
   - Home: index.md
   - Sobre Nos: sobre_nos.md
