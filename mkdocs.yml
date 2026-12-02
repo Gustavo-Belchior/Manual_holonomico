@@ -3,6 +3,8 @@ site_url: https://gustavo-belchior.github.io/Manual_holonomico/
 
 theme:
   name: material
+  features:
+    - navigation.instant
   palette:
     scheme: slate
 
