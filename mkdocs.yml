@@ -1,5 +1,5 @@
 site_name: Desenvolvimento de um Robô Modular Holonômico para Ensino
-site_url: https://gustavo-belchior.github.io/Manual_holonomico/ 
+site_url: https://gustavo-belchior.github.io/Manual_holonomico/
 
 theme:
   name: material
@@ -21,7 +21,6 @@ markdown_extensions:
   - footnotes
 
 nav:
-  - Home: index.md
+  - Início: index.md
   - Manual:
-    - Sobre Nos: sobre_nos.md
-  
+      - Sobre Nós: sobre_nos.md
