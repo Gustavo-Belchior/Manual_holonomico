@@ -1,34 +1,59 @@
-site_name: Desenvolvimento de um Robô Modular Holonômico para Ensino
-site_url: https://gustavo-belchior.github.io/Manual_holonomico/
+
+site_name: Manual de Desenvolvimento
+site_description: Documentação e tutoriais do projeto
+site_url: https://SEU-USUARIO.github.io/SEU-REPOSITORIO/
+
+repo_url: https://github.com/SEU-USUARIO/SEU-REPOSITORIO
+repo_name: SEU-USUARIO/SEU-REPOSITORIO
 
 theme:
   name: material
-  language: en
-  features:
-    - navigation.footer
-    - navigation.indexes
-    # - navigation.instant
-    # - navigation.instant.prefetch
-    # - navigation.instant.progress
-    # - navigation.prune
-    - navigation.sections
-    - navigation.tabs
-    # - navigation.tabs.sticky
-    - navigation.top
-  palette:
-    scheme: slate
+  language: pt-BR
 
-markdown_extensions:
-  - material.extensions.preview:
-      configurations:
-        - targets:
-            include:
-              - changelog/index.md
-              - customization.md
-              - insiders/changelog/*
-              - setup/extensions/*
+  palette:
+    - scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Mudar para o tema claro
+
+    - scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Mudar para o tema escuro
+
+  features:
+    # Barra lateral
+    - navigation.sections
+    - navigation.expand
+    - navigation.indexes
+    - navigation.top
+
+    # Navegação superior
+    - navigation.tabs
+    - navigation.tabs.sticky
+
+    # Índice da página
+    - toc.follow
+
+    # Outros recursos
+    - search.suggest
+    - search.highlight
+    - content.code.copy
 
 nav:
   - Início: index.md
-  - Manual:
-      - Sobre Nós: sobre_nos.md
+
+  - Introdução:
+      - sobre_nos.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - toc:
+      permalink: true
+
