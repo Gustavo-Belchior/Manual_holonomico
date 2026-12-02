@@ -37,7 +37,7 @@ theme:
     - content.code.copy
 
 nav:
-  - Início: index.md
+  - Início: docs/index.md
   - Introdução:
       - Sobre nós: sobre_nos.md
   - Cálculos: calculos.md
