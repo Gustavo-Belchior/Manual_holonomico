@@ -3,12 +3,14 @@ site_url: https://gustavo-belchior.github.io/Manual_holonomico/
 
 theme:
   name: material
+  language: en
   features:
-    - navigation.instant
-    - navigation.instant.progress
-    - navigation.instant.preview
-    - navigation.tracking
     - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.indexes
+    - toc.follow
   palette:
     scheme: slate
 
