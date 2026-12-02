@@ -9,19 +9,11 @@ theme:
     - navigation.expand
     - navigation.top
     - navigation.indexes
+    - toc.follow
   palette:
     scheme: slate
 
-  markdown_extensions:
-  - material.extensions.preview:
-      configurations:
-        - targets:
-            include:
-              - changelog/index.md
-              - customization.md
-              - insiders/changelog/*
-              - setup/extensions/*
-
 nav:
   - Home: index.md
-  - Sobre Nós: sobre_nos.md
+  - Sobre Nos: sobre_nos.md
+  
