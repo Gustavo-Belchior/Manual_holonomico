@@ -6,6 +6,8 @@ theme:
   features:
     - navigation.instant
     - navigation.tabs
+    - navigation.sections
+    - navigation.expand
   palette:
     scheme: slate
 
