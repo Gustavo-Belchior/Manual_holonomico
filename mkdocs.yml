@@ -38,11 +38,10 @@ theme:
 
 nav:
   - Início: index.md
-
   - Introdução:
       - Sobre nós: sobre_nos.md
-
   - Cálculos: calculos.md
+  - SLA: sla.md
 
 markdown_extensions:
   - admonition
