@@ -1,9 +1,6 @@
-
 site_name: Manual de Desenvolvimento
 site_description: Documentação e tutoriais do projeto
 site_url: https://gustavo-belchior.github.io/Manual_holonomico/
-
-
 
 theme:
   name: material
@@ -21,15 +18,15 @@ theme:
         name: Mudar para o tema escuro
 
   features:
+    # Navegação superior
+    - navigation.tabs
+    - navigation.tabs.sticky
+
     # Barra lateral
     - navigation.sections
     - navigation.expand
     - navigation.indexes
     - navigation.top
-
-    # Navegação superior
-    - navigation.tabs
-    - navigation.tabs.sticky
 
     # Índice da página
     - toc.follow
@@ -43,10 +40,9 @@ nav:
   - Início: index.md
 
   - Introdução:
-      - sobre_nos.md
+      - Sobre nós: sobre_nos.md
 
-  - Cálculos:
-      - calculos.md
+  - Cálculos: calculos.md
 
 markdown_extensions:
   - admonition
@@ -66,10 +62,8 @@ markdown_extensions:
   - pymdownx.tabbed:
       alternate_style: true
   - pymdownx.emoji:
-      emoji_index: !!python/name:material.extensions.emoji.twemoji
-      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+      emoji_index: !!python/name/material.extensions.emoji.twemoji
+      emoji_generator: !!python/name/material.extensions.emoji.to_svg
   - pymdownx.arithmatex:
       generic: true
       preview: false
-
-
