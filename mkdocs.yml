@@ -1,6 +1,7 @@
 site_name: Manual de Desenvolvimento
 site_description: Documentação e tutoriais do projeto
 site_url: https://gustavo-belchior.github.io/Manual_holonomico/
+edit_uri: edit/main/docs/
 
 theme:
   name: material
@@ -37,7 +38,7 @@ theme:
     - content.code.copy
 
 nav:
-  - Início: docs/index.md
+  - Início: index.md
   - Introdução:
       - Sobre nós: sobre_nos.md
   - Cálculos: calculos.md
