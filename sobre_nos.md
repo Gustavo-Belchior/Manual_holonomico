@@ -1,3 +1,0 @@
-## Somos a epiibots
-
-tchau
